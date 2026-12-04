@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestionnaire de mots de passe</title>
+    <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+    <h2>Gestionnaire de mots de passe</h2>
+
+    <form method="POST">
+        <input type="password" name="mdp" placeholder="Veuillez entrer votre mot de passe">
+        <button type="submit" name="cx" value="save">Sauvegarder (Save)</button>
+        <button type="submit" name="cx" value="read">Lire (Read)</button>
+    </form>
+    <H2>
+        <ul>
+            ➔ Il doit contenir au moins 8 caractères.
+        </ul>
+        <ul>
+            ➔ Il doit contenir au moins une lettre majuscule.
+        </ul>
+        <ul>
+            ➔ Il doit contenir au moins une lettre minuscule.
+        </ul>
+        <ul>
+            ➔ Il doit contenir au moins un chiffre.
+        </ul>
+        <ul>
+            ➔ Il doit contenir au moins un caractère spécial (! @ # $ % ^ & *).
+        </ul>
+    </H2>
+
+    {% if message %}
+        <p><strong>{{ message }}</strong></p>
+    {% endif %}
+
+    {% if hashs %}
+        <h3>Mots de passe hachés enregistrés :</h3>
+        <ul>
+            {% for h in hashs %}
+                <li>{{ h }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>

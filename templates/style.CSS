@@ -1,0 +1,16 @@
+body 
+{ 
+	font-family: Arial, sans-serif; max-width: 650px; margin: 40px auto; padding: 20px; 
+}
+input 
+{ 
+padding: 8px; width: 260px; 
+}
+button 
+{ 
+	padding: 8px 14px; cursor: pointer; 
+}
+ul 
+{ 
+background: #f4f4f4; padding: 15px 30px; font-family: monospace; word-break: break-all; 
+}
